@@ -1,0 +1,205 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: #000;
+  border-bottom: 1px solid #222;
+  position: fixed;
+  top: 5px;
+  width: 100%;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+/* 🔥 Hover effect for links */
+.nav-links a:hover {
+  color: #999;
+}
+
+/* Contact Us Button */
+.contact-btn {
+  background-color: #111;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 25px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+/* ✨ Hover effect for button */
+.contact-btn:hover {
+  background-color: #fff;
+  color: #000;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+.services-section {
+  max-width: 800px;
+  padding: 20px 40px;
+}
+
+.small-title {
+  color: #aaa;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.main-heading {
+  font-size: 44px;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.description {
+  color: #ccc;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.consult-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  background-color: #111;
+  border: 1px solid #333;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+}
+
+.card {
+  background-color: #0d0d0d;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.card a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* 🔥 Hover Effect */
+.card:hover {
+  background-color: #1a1a1a;
+  transform: translateY(-10px);
+  border-color: #555;
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+}
+ .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .contact-form {
+      padding: 60px;
+    }
+
+    .contact-form h5 {
+      color: #999;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .contact-form h1 {
+      font-size: 3rem;
+      margin: 20px 0;
+      line-height: 1.1;
+    }
+
+    .contact-form p {
+      color: #ccc;
+      margin-bottom: 40px;
+      line-height: 1.5;
+    }
+
+    form label {
+      display: block;
+      margin: 20px 0 8px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 15px;
+      background: #111;
+      border: 1px solid #333;
+      border-radius: 4px;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    .image-section img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
